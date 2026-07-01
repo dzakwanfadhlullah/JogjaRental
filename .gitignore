@@ -52,6 +52,10 @@ references/
 *.ai
 *.fig
 
+# Production website assets (reference/source images remain ignored)
+!public/images/jogja-rental/
+!public/images/jogja-rental/*
+
 # AI coding assistants and generated context
 .a
 .aider*

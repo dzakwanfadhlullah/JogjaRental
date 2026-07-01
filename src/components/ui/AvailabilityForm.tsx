@@ -68,7 +68,7 @@ export function AvailabilityForm() {
               placeholder={field.label}
               aria-invalid={Boolean(errors[field.name])}
               aria-describedby={errors[field.name] ? `${field.name}-error` : undefined}
-              className="h-[52px] w-full border border-transparent bg-white px-5 text-[14px] outline-none placeholder:text-[var(--muted)] focus:border-[var(--text)]"
+              className="h-[64px] w-full min-w-0 border border-transparent bg-white px-5 text-[16px] outline-none placeholder:text-[var(--muted)] focus:border-[var(--text)] md:h-[52px] md:text-[14px]"
             />
             {errors[field.name] && <p id={`${field.name}-error`} className="mt-1 text-[12px] text-[var(--accent)]">{errors[field.name]}</p>}
           </div>
@@ -80,7 +80,7 @@ export function AvailabilityForm() {
             name="car"
             value={values.car}
             onChange={(event) => setValues((current) => ({ ...current, car: event.target.value }))}
-            className="h-[52px] w-full appearance-none border border-transparent bg-white px-5 text-[14px] outline-none focus:border-[var(--text)]"
+            className="h-[64px] w-full min-w-0 appearance-none border border-transparent bg-white px-5 text-[16px] outline-none focus:border-[var(--text)] md:h-[52px] md:text-[14px]"
           >
             <option value="Avanza">Avanza</option>
             <option value="Innova">Innova</option>
@@ -103,11 +103,11 @@ export function AvailabilityForm() {
       <button
         type="submit"
         disabled={status === "loading"}
-        className="mt-2.5 flex h-[52px] w-full items-center justify-between border border-[var(--text)] bg-[var(--text)] px-5 text-left text-white transition-colors hover:bg-transparent hover:text-[var(--text)] disabled:cursor-wait disabled:opacity-60"
+        className="mt-4 flex h-[60px] w-full items-center justify-between border border-[var(--text)] bg-white px-5 text-left text-[16px] text-[var(--text)] transition-colors hover:bg-[var(--text)] hover:text-white disabled:cursor-wait disabled:opacity-60 md:mt-2.5 md:h-[52px] md:bg-[var(--text)] md:text-[14px] md:text-white md:hover:bg-transparent md:hover:text-[var(--text)]"
       >
         <span>{status === "loading" ? "Mengirim…" : "Submit"}</span><span aria-hidden="true">→</span>
       </button>
-      <p className="mt-4 text-[12px] text-[var(--muted)]">Detail perjalanan tidak langsung menjadi pesanan. Admin akan menghubungi kamu untuk konfirmasi.</p>
+      <p className="mt-4 text-[13px] leading-[1.45] text-[var(--muted)] md:text-[12px]">Detail perjalanan tidak langsung menjadi pesanan. Admin akan menghubungi kamu untuk konfirmasi.</p>
       {message && <p role="alert" className="mt-3 text-[12px] text-[var(--accent)]">{message}</p>}
     </form>
   );

@@ -8,7 +8,7 @@ export function SimplePage({ eyebrow, title, intro, children }: { eyebrow: strin
       <header className="border-b border-[var(--line)] px-[var(--page-gutter)] py-7">
         <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between sm:gap-8">
           <Link href="/" className="display-label text-[32px]">JR</Link>
-          <Navbar className="justify-start sm:justify-end" />
+          <Navbar className="md:justify-end" />
         </div>
       </header>
       <main>
