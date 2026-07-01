@@ -1,0 +1,5 @@
+import type { Metadata } from "next";
+import { SimplePage } from "@/components/layout/SimplePage";
+export const metadata: Metadata = { title: "Syarat Rental Mobil", description: "Syarat rental mobil lepas kunci dan dengan driver di Jogja Rental." };
+const terms = [["Dengan Driver", "Jadwal, durasi, rute, biaya parkir, tol, dan kebutuhan penginapan driver dikonfirmasi sebelum perjalanan."], ["Lepas Kunci", "Penyewa perlu melalui verifikasi identitas dan domisili. Ketersediaan layanan bergantung pada unit dan area."], ["Pembatalan", "Ketentuan pembatalan dan perubahan jadwal dijelaskan admin sebelum pembayaran atau konfirmasi booking."]];
+export default function Page() { return <SimplePage eyebrow="SYARAT" title="Syarat dibuat jelas sebelum mobil berangkat." intro="Detail final selalu mengikuti konfirmasi tertulis dari admin untuk perjalanan Anda."><div className="divide-y divide-[var(--line)]">{terms.map(([title, body]) => <section key={title} className="grid gap-6 py-10 md:grid-cols-3"><h2 className="text-[28px] tracking-[-0.04em]">{title}</h2><p className="max-w-[600px] text-[var(--muted)] md:col-span-2">{body}</p></section>)}</div></SimplePage>; }

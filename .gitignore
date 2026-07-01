@@ -1,0 +1,74 @@
+# Dependencies and build output
+node_modules/
+.next/
+dist/
+out/
+coverage/
+*.tsbuildinfo
+
+# Environment variables and private configuration
+.env
+.env.*
+!.env.example
+*.local
+*.secret
+secrets/
+
+# Credentials and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+credentials.json
+service-account*.json
+
+# Runtime and local data
+.data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+
+# Documentation and planning material
+*.md
+docs/
+reference/
+references/
+
+# Images and design exports
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.avif
+*.gif
+*.svg
+*.tif
+*.tiff
+*.psd
+*.ai
+*.fig
+
+# AI coding assistants and generated context
+.a
+.aider*
+.codex/
+.claude/
+.cursor/
+.continue/
+.github/copilot-instructions.md
+AGENTS.md
+CLAUDE.md
+AI_CONTEXT.*
+PROMPT.*
+prompts/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
