@@ -7,7 +7,7 @@ export function Navbar({ className }: { className?: string }) {
     <nav
       aria-label="Navigasi utama"
       className={cn(
-        "flex w-full items-center justify-end gap-x-3 text-[13px] font-medium md:w-auto md:gap-x-[18px] md:text-[12px]",
+        "grid w-full grid-cols-5 items-center gap-x-1 text-[12px] font-medium md:flex md:w-auto md:justify-end md:gap-x-[18px] md:text-[12px]",
         className,
       )}
     >
@@ -15,7 +15,7 @@ export function Navbar({ className }: { className?: string }) {
         <Link
           key={item.href}
           href={item.href}
-          className="flex min-h-8 items-center justify-center border-b border-transparent text-center transition-colors hover:border-[var(--text)] md:min-h-0 md:py-2"
+          className="flex min-h-10 min-w-0 items-center justify-center border-b border-transparent px-1 text-center transition-colors hover:border-[var(--text)] md:min-h-0 md:px-0 md:py-2"
         >
           {item.label}
         </Link>

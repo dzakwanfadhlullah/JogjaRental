@@ -8,9 +8,9 @@ export function TrustSection() {
       <Reveal className="flex min-h-[210px] items-center justify-center px-5 text-center md:min-h-[316px] md:px-[var(--page-gutter)]">
         <h2 id="trust-heading" className="editorial-heading">Kenapa Banyak yang Booking</h2>
       </Reveal>
-      <div className="grid grid-cols-3 border-t border-[var(--line)]">
+      <div className="grid border-t border-[var(--line)] sm:grid-cols-3">
         {trustItems.map((item, index) => (
-          <div key={item.title} className={index > 0 ? "border-l border-[var(--line)]" : ""}>
+          <div key={item.title} className={index > 0 ? "border-t border-[var(--line)] sm:border-l sm:border-t-0" : ""}>
             <TrustCard item={item} />
           </div>
         ))}

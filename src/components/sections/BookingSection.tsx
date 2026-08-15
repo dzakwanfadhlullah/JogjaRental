@@ -5,7 +5,7 @@ import { Reveal } from "@/components/ui/Reveal";
 export function BookingSection() {
   return (
     <section className="section-border" aria-labelledby="booking-heading">
-      <div className="flex min-h-[980px] items-end px-5 py-20 md:hidden">
+      <div className="px-5 py-20 md:hidden">
         <Reveal className="w-full">
           <h2 id="booking-heading" className="editorial-heading max-w-[350px]">Booking mobil di Jogja</h2>
           <p className="mt-7 max-w-[355px] text-[15px] leading-[1.45] text-[var(--muted)]">

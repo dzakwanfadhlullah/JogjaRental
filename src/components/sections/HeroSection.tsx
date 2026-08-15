@@ -4,32 +4,32 @@ import { ArrowLink } from "@/components/ui/ArrowLink";
 
 export function HeroSection() {
   return (
-    <section className="relative h-[738px] overflow-hidden md:min-h-[826px]" aria-labelledby="hero-heading">
+    <section className="relative h-[720px] overflow-hidden sm:h-[738px] md:min-h-[826px]" aria-labelledby="hero-heading">
       <div className="relative h-full px-5 pt-6 md:hidden">
         <h1 id="hero-heading" className="display-wordmark relative z-10 whitespace-nowrap">
           Jogja Rental
         </h1>
-        <div className="relative z-20 mt-1">
+        <div className="relative z-20 mt-2 border-y border-[var(--line)]">
           <Navbar />
         </div>
 
-        <div className="pointer-events-none absolute inset-x-[-18%] bottom-[126px] top-[92px]">
+        <div className="pointer-events-none absolute inset-x-[-8%] bottom-[138px] top-[112px] sm:inset-x-[-14%]">
           <Image
             src="/images/jogja-rental/hero-car.png"
             alt="Mobil rental bersih untuk perjalanan di Jogja"
             fill
             priority
-            sizes="136vw"
+            sizes="116vw"
             className="object-contain object-center"
           />
         </div>
 
-        <div className="absolute inset-x-5 bottom-[40px] z-20 flex items-end justify-between gap-4">
-          <div>
-            <p className="display-label text-[34px] text-[var(--accent)]">JOGJA</p>
+        <div className="absolute inset-x-5 bottom-8 z-20 grid grid-cols-[minmax(0,1fr)_auto] items-end gap-3">
+          <div className="min-w-0">
+            <p className="display-label text-[32px] text-[var(--accent)] sm:text-[34px]">JOGJA</p>
             <p className="mt-1 text-[13px]">Mulai dari Rp350.000 / 12 jam</p>
           </div>
-          <ArrowLink href="#ketersediaan" className="min-w-[112px]">Booking</ArrowLink>
+          <ArrowLink href="#ketersediaan" className="min-w-[108px] gap-5 px-4">Booking</ArrowLink>
         </div>
       </div>
 
