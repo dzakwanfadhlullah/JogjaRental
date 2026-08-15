@@ -5,7 +5,7 @@ import { ArrowLink } from "@/components/ui/ArrowLink";
 
 export function FleetCard({ fleet }: { fleet: Fleet }) {
   return (
-    <article className="relative flex min-h-[560px] flex-col px-5 pb-8 pt-6 sm:min-h-[520px] md:min-h-[761px] md:h-auto md:justify-between md:p-[var(--page-gutter)]">
+    <article className="group relative flex min-h-[560px] flex-col px-5 pb-8 pt-6 sm:min-h-[520px] md:min-h-[761px] md:h-auto md:justify-between md:p-[var(--page-gutter)]">
       <div className="grid gap-5 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-start md:gap-8">
         <div className="min-w-0">
           <h3 className="display-label break-words text-[32px] sm:text-[34px] md:text-[64px]">{fleet.name}</h3>
@@ -22,7 +22,7 @@ export function FleetCard({ fleet }: { fleet: Fleet }) {
       </div>
 
       <div className="relative my-5 h-[190px] w-full sm:my-3 sm:h-[215px] md:my-6 md:h-[390px]">
-        <Image src={fleet.image} alt={fleet.imageAlt} fill sizes="(max-width: 767px) 90vw, 50vw" className="object-contain" />
+        <Image src={fleet.image} alt={fleet.imageAlt} fill sizes="(max-width: 767px) 90vw, 50vw" className="object-contain transition-transform duration-700 ease-out group-hover:scale-[1.018]" />
       </div>
 
       <div className="mt-auto flex flex-col items-stretch gap-5 text-left sm:items-center sm:text-center md:flex-row md:items-end md:justify-between md:gap-5 md:text-left">

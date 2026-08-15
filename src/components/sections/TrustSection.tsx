@@ -11,7 +11,9 @@ export function TrustSection() {
       <div className="grid border-t border-[var(--line)] sm:grid-cols-3">
         {trustItems.map((item, index) => (
           <div key={item.title} className={index > 0 ? "border-t border-[var(--line)] sm:border-l sm:border-t-0" : ""}>
-            <TrustCard item={item} />
+            <Reveal className="h-full" delay={index * 0.08}>
+              <TrustCard item={item} />
+            </Reveal>
           </div>
         ))}
       </div>
